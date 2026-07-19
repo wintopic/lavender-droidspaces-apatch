@@ -1,0 +1,16 @@
+boot.img
+*.img
+*.apk
+*.ko
+*.pem
+*.key
+*.p12
+*.pfx
+
+/artifacts/
+/out/
+/sources/
+/toolchains/
+/work/
+__pycache__/
+*.pyc
